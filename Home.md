@@ -1,3 +1,7 @@
-# Welcome to the Practicas-JS wiki!
+# ¡Bienvenido a la wiki!
 
-[Explicación del proyecto](/README.md)
+Aquí podrás encontrar todas las secciones para poder implementar tu proyecto de manera rápida y simple.
+
+## Índice de navegación
+
+[Explicación del proyecto](/proyecto.md)
